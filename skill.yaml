@@ -1,0 +1,5 @@
+name: local_personal_cloud_drive
+title: Personal cloud drive
+description: Build a personal cloud drive Space with chunked upload, folders, trash and preview, and share any file as a 24 hour public download link through Muse built-in storage. Use when the user asks for a personal cloud drive, a private netdisk, or a shareable download link.
+category: Work and knowledge
+include_in_prompt: true
